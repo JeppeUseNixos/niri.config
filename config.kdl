@@ -291,6 +291,11 @@ window-rule {
 	open-maximized true
 }
 
+window-rule {
+	match app-id="zen"
+	open-maximized true
+}
+
 // Window rules let you adjust behavior for individual windows.
 // Find more information on the wiki:
 // https://yalter.github.io/niri/Configuration:-Window-Rules
